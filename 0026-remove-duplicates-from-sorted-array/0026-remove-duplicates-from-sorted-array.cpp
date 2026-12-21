@@ -2,12 +2,14 @@ class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
         int left = 0;
-        for(int i=1;i<nums.size();i++){
-            if(nums[i]!=nums[left]){
+        int count = 0;
+        for(int right = 1;right<nums.size();right++){
+            if(nums[left]!=nums[right]){
                 left++;
-                nums[left] = nums[i];
+                count++;
+                nums[left] = nums[right];
             }
         }
-        return left+1;
+        return count+1;
     }
 };
