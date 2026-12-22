@@ -350,4 +350,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Vivek2006n/LeetCode-Solutions-CPP/tree/master/2778-sum-of-squares-of-special-elements) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Vivek2006n/LeetCode-Solutions-CPP/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Vivek2006n/LeetCode-Solutions-CPP/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
