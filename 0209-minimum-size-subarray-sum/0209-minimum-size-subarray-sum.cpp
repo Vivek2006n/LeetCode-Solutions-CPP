@@ -1,19 +1,19 @@
 class Solution {
 public:
     int minSubArrayLen(int target, vector<int>& nums) {
-         int sum =0;
-            int left = 0;
-            int minLen = INT_MAX;
-            for(int right=0;right<nums.size();right++){
-                    sum += nums[right];
-                    while(sum >= target){
-                         minLen = min(minLen,right-left+1);
-                          sum -= nums[left];
-                          left++;
-                    } 
-            }
-            if (minLen == INT_MAX)
-                return 0;
-            return minLen;
+            int low = 0;
+            int sum = 0;
+            int mini = INT_MAX;
+
+                for(int high = 0;high<nums.size();high++){
+                    sum+=nums[high];
+                    while(sum>=target){
+                        int len = high-low+1;
+                        mini = min(mini,len);
+                        sum-=nums[low];
+                        low++;
+                    }
+                }
+            return mini == INT_MAX ? 0 : mini;
     }
 };
